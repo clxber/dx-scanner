@@ -1,14 +1,14 @@
 {
   "position": 10,
-  "done": 8210,
+  "done": 8876,
   "total_ips": 10,
   "phase": "full",
   "shard_index": 4,
   "shard_total": 8,
-  "started_at": "2026-12-01 21:56:55",
+  "started_at": "2026-12-01 22:04:47",
   "completed": true,
   "session": 1,
-  "f_offset": 330,
+  "f_offset": 340,
   "all_upstream_ips_len": 1225,
-  "completed_at": "2026-12-01 21:59:02"
+  "completed_at": "2026-12-01 22:07:13"
 }
