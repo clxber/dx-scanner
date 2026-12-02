@@ -5,10 +5,10 @@
   "phase": "full",
   "shard_index": 6,
   "shard_total": 8,
-  "started_at": "2026-12-02 01:36:35",
+  "started_at": "2026-12-02 01:44:37",
   "completed": true,
   "session": 1,
-  "f_offset": 600,
+  "f_offset": 610,
   "all_upstream_ips_len": 1225,
-  "completed_at": "2026-12-02 01:36:35"
+  "completed_at": "2026-12-02 01:44:37"
 }
