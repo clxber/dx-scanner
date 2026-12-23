@@ -1,0 +1,13 @@
+{
+  "position": 3750,
+  "done": 328691,
+  "total_ips": 3750,
+  "phase": "common",
+  "shard_index": 2,
+  "shard_total": 8,
+  "started_at": "2026-12-23 21:26:22",
+  "completed": true,
+  "session": 1,
+  "c_offset": 720000,
+  "completed_at": "2026-12-23 22:31:07"
+}
